@@ -39,7 +39,7 @@
 
 ### 3) Repo holen
 ```bash
-git clone <REPO-URL>
+git clone https://github.com/thetruealchemist/n8n-rag.git
 cd n8n-rag
 ```
 
